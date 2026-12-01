@@ -1,0 +1,15 @@
+{
+    "name": "platonparv/learnphp",
+    "autoload": {
+        "psr-4": {
+            "Platonparv\\Learnphp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Slimerduck",
+            "email": "platon.parv@tptlive.ee"
+        }
+    ],
+    "require": {}
+}
