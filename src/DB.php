@@ -25,11 +25,11 @@ private $conn;
         }
     }
     
-    public function all(){
-        $sql = "SELECT * FROM posts";
+    public function all($table, $class){
+        $sql = "SELECT * FROM $table";
         $result = $this->conn->query($sql);
-        $result->setFetchMode(PDO::FETCH_CLASS, Post::class);
-        return $result->fetchall();
+        $result->setFetchMode(PDO::FETCH_CLASS, $class);
+        return $result->fetchAll();
     }
 
         public function find($table, $class, $id) {
